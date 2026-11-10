@@ -1,0 +1,5 @@
+v1
+{"path":"file:///home/hans/praktikum-bigdata/tugas10_stream/batch_2.csv","timestamp":1794294232883,"batchId":0}
+{"path":"file:///home/hans/praktikum-bigdata/tugas10_stream/batch_3.csv","timestamp":1794294238925,"batchId":0}
+{"path":"file:///home/hans/praktikum-bigdata/tugas10_stream/batch_1.csv","timestamp":1794294322603,"batchId":0}
+{"path":"file:///home/hans/praktikum-bigdata/tugas10_stream/batch_4.csv","timestamp":1794294387096,"batchId":0}

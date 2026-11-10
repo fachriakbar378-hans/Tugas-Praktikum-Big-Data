@@ -1,0 +1,4 @@
+pesanan_id,nama_cabang,nama_menu,qty,harga_satuan,waktu_pesan
+P001,Magelang,Kopi Susu,2,18000,2026-11-10 14:05:22
+P002,Solo,Americano,1,15000,2026-11-10 14:05:22
+P003,Magelang,Matcha Latte,3,22000,2026-11-10 14:05:22

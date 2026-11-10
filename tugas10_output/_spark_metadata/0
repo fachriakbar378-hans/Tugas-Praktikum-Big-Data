@@ -1,0 +1,5 @@
+v1
+{"path":"file:///home/hans/praktikum-bigdata/tugas10_output/part-00000-ce63cee0-0c8c-498c-90c1-f72b737c14ad-c000.snappy.parquet","size":1879,"isDir":false,"modificationTime":1794294387757,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/hans/praktikum-bigdata/tugas10_output/part-00001-a0a512ef-7272-418a-8d3f-2986982cb48a-c000.snappy.parquet","size":1863,"isDir":false,"modificationTime":1794294387757,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/hans/praktikum-bigdata/tugas10_output/part-00002-8fe9854b-c7cb-4c40-ad63-aacc54f69c2d-c000.snappy.parquet","size":1792,"isDir":false,"modificationTime":1794294387757,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/hans/praktikum-bigdata/tugas10_output/part-00003-f8c47fd1-95f6-4b98-8ef9-5c62ca0060b6-c000.snappy.parquet","size":1789,"isDir":false,"modificationTime":1794294387757,"blockReplication":1,"blockSize":33554432,"action":"add"}

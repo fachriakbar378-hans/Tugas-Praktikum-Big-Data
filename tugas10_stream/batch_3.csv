@@ -1,0 +1,4 @@
+pesanan_id,nama_cabang,nama_menu,qty,harga_satuan,waktu_pesan
+P006,Magelang,Americano,2,15000,2026-11-10 14:03:58
+P007,Yogyakarta,Kopi Susu,2,18000,2026-11-10 14:03:58
+P008,Semarang,Croissant,5,25000,2026-11-10 14:03:58
