@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1796567386813,"sparkVersion":"3.5.9","uid":"VectorAssembler_fdcd092c5094","paramMap":{"outputCol":"features","inputCols":["menu_vec","cabang_vec","qty","waktu_tunggu_menit"]},"defaultParamMap":{"outputCol":"VectorAssembler_fdcd092c5094__output","handleInvalid":"error"}}

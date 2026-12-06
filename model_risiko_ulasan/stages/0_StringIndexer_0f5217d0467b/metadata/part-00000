@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1796567386496,"sparkVersion":"3.5.9","uid":"StringIndexer_0f5217d0467b","paramMap":{"outputCol":"menu_idx","inputCol":"nama_menu"},"defaultParamMap":{"stringOrderType":"frequencyDesc","outputCol":"StringIndexer_0f5217d0467b__output","handleInvalid":"error"}}
